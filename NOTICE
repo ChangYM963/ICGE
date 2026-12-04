@@ -1,0 +1,17 @@
+ICGE preview
+
+The graph editor, feature packing, loss and accounting
+modules are extracted from the local research implementation. Package imports
+have been relocated; benchmark orchestration and LLM service integrations are
+omitted. The runnable example, data loader, and public tests are release helpers.
+
+The variational task-role encoder and continuous link proposer follow the
+G-Designer formulation (Zhang et al., 2025). They are taken from the experiment's
+local paper-based reconstruction, not copied from its upstream implementation.
+
+The demand records originate from MABIM / ReplenishmentEnv:
+https://github.com/VictorYXL/ReplenishmentEnv
+Commit: e667565615461ecd4102a60ad1ecd6b772e357d6
+License copy: third_party/MABIM_LICENSE
+The derived case records select demand windows and add constructed business
+and information schedules. These modifications are described in data/README.md.

@@ -2,11 +2,29 @@
 
 [Back to the project overview](../README.md)
 
-This page collects the manuscript's reported figures and encoder ablation.
+This page collects the manuscript's result figures, cost breakdown, and encoder ablation.
 Figure and table numbers follow the paper. Main benchmark results are listed
 in the [project overview](../README.md#main-results).
 
 ## Where the net-return gain comes from
+
+**Table 3.** Collaboration cost breakdown, in mean simulation currency per
+episode. Slash-separated entries follow the paired components in each row.
+
+*Panel A: connection purpose.*
+
+| Cost component | ICGE | No-Editor | GPTSwarm | AgentPrune | G-Designer |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Business / final aggregation: communication | 3.9400 / 0 | 4.9942 / 0 | 3.1583 / 0.9875 | 5.1733 / 1.8400 | 5.7983 / 1.8400 |
+| Business / final aggregation: adjustment | 8.2458 / 0 | 16.4333 / 0 | 12.0896 / 3.2833 | 25.2458 / 12.0750 | 24.3250 / 12.0750 |
+| **Total collaboration cost** | 12.1858 | 21.4275 | 19.5187 | 44.3342 | 44.0383 |
+
+*Panel B: adjustment timing.*
+
+| Cost component | ICGE | No-Editor | GPTSwarm | AgentPrune | G-Designer |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Initial build / intra-day switching | 1.0500 / 0 | 2.9458 / 0 | 2.3583 / 0 | 1.1500 / 23.6375 | 1.8583 / 22.4104 |
+| Cross-day modification | 7.1958 | 13.4875 | 13.0146 | 12.5333 | 12.1312 |
 
 ![Accounting bridge and timing of graph adjustment costs](figures/cost_attribution.png)
 
